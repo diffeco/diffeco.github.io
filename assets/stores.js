@@ -2,9 +2,10 @@
 
 // Add a public storefront URL to publish its download link across the site.
 const stores = {
-  taxi: { 'App Store': null, 'Google Play': null },
-  cozy: { 'App Store': null, 'Google Play': null },
-  veylune: { 'App Store': null }
+  catlife: { 'App Store': null, 'Google Play': null },
+  taxi: { 'App Store': 'https://apps.apple.com/tw/app/%E8%A8%88%E7%A8%8B%E8%BB%8A%E8%A8%98%E5%B8%B3/id6842838779', 'Google Play': null },
+  cozy: { 'App Store': 'https://apps.apple.com/tw/app/%E6%97%A5%E5%B8%B8%E8%A8%98%E5%B8%B3/id6842840183', 'Google Play': null },
+  veylune: { 'App Store': 'https://apps.apple.com/tw/app/%E7%A7%81%E5%AF%86%E7%9B%B8%E7%B0%BF-veylune/id6846321274' }
 };
 
 for (const status of document.querySelectorAll('.store-status')) {
