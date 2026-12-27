@@ -1,0 +1,8 @@
+.trailer-screen{aspect-ratio:16/9;margin:24px 0 14px;background:#02080b;overflow:hidden;border-radius:12px}
+.trailer-screen iframe,.trailer-screen a{display:block;width:100%;height:100%;border:0}
+.trailer-screen a{display:flex;align-items:flex-end;padding:5%;background:linear-gradient(transparent 42%,#030c14ba),url(surge.webp) 68% center/cover}
+.trailer-screen span{color:#251808;background:#ffb456;padding:14px 21px;border-radius:32px;font-weight:650;font-size:clamp(14px,1.3vw,18px)}
+.trailer-screen a:hover span{background:#ffcf90}
+.trailer-screen a:focus-visible{outline:3px solid white;outline-offset:-5px}
+.trailer-links{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;color:#becfd4;line-height:1.6}
+.trailer-links a{color:#ffca86;text-decoration:underline;text-underline-offset:4px}
