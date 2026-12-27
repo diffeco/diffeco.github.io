@@ -83,7 +83,8 @@ for(const dialog of all('dialog')){
 }
 const reader=one('.reader');
 if(reader){
-  const previews=all('.screens a');
+  let previews;
+  const images=all('.screens a');
   const display=one('figure img',reader);
   let current=0, startX=0, startY=0;
   function show(index){
@@ -92,10 +93,11 @@ if(reader){
     display.alt=one('img',previews[current]).alt;
     one('figcaption',reader).textContent=(current+1)+' / '+previews.length;
   }
-  previews.forEach((item,i)=>item.addEventListener('click',e=>{
+  images.forEach(item=>item.addEventListener('click',e=>{
     if(e.metaKey || e.ctrlKey || e.shiftKey || !reader.showModal) return;
     e.preventDefault();
-    show(i);
+    previews=all('a',item.closest('.screens'));
+    show(previews.indexOf(item));
     reader.showModal();
   }));
   one('.before').onclick=()=>show(current-1);
@@ -189,7 +191,7 @@ if(cinema){
     });
   }
   cinema.addEventListener('close',()=>player.replaceChildren());
-  if(!reduced.matches){
+  if(!reduced.matches && one('.stars')){
     const stars=one('.stars');
     for(let i=0;i<58;i++){
       const star=document.createElement('b');
@@ -206,7 +208,7 @@ if(copy){
   copy.onclick=async()=>{
     try{
       await navigator.clipboard.writeText(address);
-      label.textContent='已複製電子信箱';
+      label.textContent=document.documentElement.lang==='en'?'Copied':'已複製電子信箱';
       clearTimeout(reset);reset=setTimeout(()=>label.textContent=address,2000);
     }catch{
       const range=document.createRange();
@@ -215,4 +217,34 @@ if(copy){
       getSelection().addRange(range);
     }
   };
+}
+
+// Keep the original #moments permalink. A game link selects its own gallery.
+const gallerySwitch = one('.switcher');
+if (gallerySwitch) {
+  const panels = all('.game-strip');
+  function selectGame(id, scroll) {
+    for (const panel of panels) panel.hidden = panel.id !== id;
+    for (const link of all('a', gallerySwitch)) {
+      if (link.hash === '#' + id) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+    if (scroll) one('.showcase').scrollIntoView({block:'start'});
+  }
+  function readGame() {
+    const id = location.hash.slice(1);
+    if (panels.some(panel => panel.id === id)) selectGame(id, true);
+  }
+  selectGame('moments', false);
+  readGame();
+  for (const link of all('.peek,.switcher a')) {
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+      selectGame(link.hash.slice(1), link.classList.contains('peek'));
+      if (link.classList.contains('peek')) one('[aria-current]',gallerySwitch).focus({preventScroll:true});
+    });
+  }
+  addEventListener('hashchange', readGame);
 }
