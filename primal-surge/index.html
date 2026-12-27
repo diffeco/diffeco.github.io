@@ -18,7 +18,7 @@
 <a class="skip" href="#main">跳到內容</a>
     <header class="mast" id="mast"><div class="row mast-row">
       <a class="signature" href="/"><img src="/assets/mark.svg" width="44" height="40" alt="">Yiverse Studio</a>
-      <nav class="primary" id="primary" aria-label="主要導覽"><a href="/#home" data-link="home" aria-current="page">主力遊戲</a><a href="/#apps" data-link="apps">應用程式</a><a href="/#films" data-link="films">影音創作</a><a href="/#about" data-link="about">關於我們</a><a href="/support.html" data-link="support">客服與政策</a></nav>
+      <nav class="primary" id="primary" aria-label="主要導覽"><a href="/#home" data-link="home" aria-current="page">遊戲作品</a><a href="/#apps" data-link="apps">應用程式</a><a href="/#films" data-link="films">影音創作</a><a href="/#about" data-link="about">關於我們</a><a href="/support.html" data-link="support">客服與政策</a></nav>
       <div class="utilities"><details class="locale"><summary aria-label="Language · 繁體中文"><svg class="i i-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/></svg><span>繁體中文</span><svg class="i i-drop" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
             <nav class="language-list" aria-label="Language"><a lang="zh-Hant" hreflang="zh-Hant" href="/primal-surge/" aria-current="page">繁體中文<svg class="i i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5.5 5.5L20 7"/></svg></a><a lang="en" hreflang="en" href="/primal-surge/en/">English</a></nav></details>
         <button class="menu" aria-expanded="false" aria-controls="primary" aria-label="選單"><span></span><span></span></button>
@@ -26,7 +26,10 @@
     </div></header>
 <main id="main">
  <section class="hunt">
- <img class="rex" src="/assets/primal/cover.webp" alt="" fetchpriority="high" width="844" height="1500">
+ <picture>
+   <source media="(max-width:720px)" srcset="/assets/primal/ambush.webp" width="960" height="1200">
+   <img class="rex" src="/assets/primal/surge.webp" alt="" fetchpriority="high" width="1793" height="877">
+ </picture>
  <div class="row"><div class="brief">
  <h1 class="identity"><img src="/assets/primal/wordmark.webp" alt="恐龍狂潮"><span>PRIMAL SURGE</span></h1>
  <h2>你能生存5分鐘嗎？</h2>
@@ -40,7 +43,7 @@
  <h2>五大獵場，五種生存考驗</h2>
  <div class="grounds"><article style="--biome:0%"><div><h3>霧谷雨林</h3><p>穿過蕨林，甩開從兩側包抄的迅猛龍。</p></div></article><article style="--biome:25%"><div><h3>熔岩斷層</h3><p>地面亮起紅圈就立刻換位，別讓地火封住退路。</p></div></article><article style="--biome:50%"><div><h3>極夜凍原</h3><p>閃過冰霧和猛獁象的重踩，小心側後方的劍齒虎。</p></div></article><article style="--biome:75%"><div><h3>赤金沙海</h3><p>沙蠍潛伏在腳下。陷入流沙時，把搖桿向外拉到底。</p></div></article><article style="--biome:100%"><div><h3>幽光菌沼</h3><p>繞過劇毒孢霧，再躲開巨鱷接連撲咬。</p></div></article></div></section>
  <section class="gear">
-  <div class="armory"><img src="/assets/primal/04-base.webp" loading="lazy" alt="駿煞"><img src="/assets/primal/05-team.webp" loading="lazy" alt="瞬滅"></div>
+  <img class="operators" src="/assets/primal/operators.webp" width="940" height="1175" loading="lazy" alt="駿煞與瞬滅並肩迎戰">
   <div class="loadout"><div class="eyeline">02 &nbsp; / &nbsp; LOADOUT</div>
   <h2>選好搭檔，火力全開</h2>
   <h3>駿煞 · 機動突擊</h3>
@@ -53,15 +56,19 @@
  <section class="endless"><div class="eyeline">03 &nbsp; / &nbsp; ENDLESS SURVIVAL</div><h2>撐過五分鐘，下一場挑戰無盡生存</h2>
  <p>通關模式每 30 秒加大攻勢。想比比誰撐得最久？切換到無盡生存，五座獵場各有五種難度，共 25 組全球排行榜，讓每一秒都算數。</p>
  </section>
+ <!-- Trailer slot. Insert the approved video and poster here, before the screenshots. -->
+ <template id="primal-trailer">
+  <figure class="trailer"></figure>
+ </template>
  <section id="gallery" class="gallery"><div><h2>遊戲實景</h2><p>上市前版本 · 點選畫面放大</p></div><div class="controls"><button class="round" data-step="-1" aria-label="上一張"><svg class="i i-left" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7 7-7-7 7-7"/></svg></button><button class="round" data-step="1" aria-label="下一張"><svg class="i i-right" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
- <div class="screens" tabindex="0"><a href="/assets/primal/01-fight-20.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/01-fight-20.webp" alt="霧谷雨林的龍群"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/03-zone1-7.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/03-zone1-7.webp" alt="熔岩斷層的地火"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/02-zone2-7.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/02-zone2-7.webp" alt="極夜凍原的冰霧"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/04-base.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/04-base.webp" alt="前哨站與駿煞"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/05-team.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/05-team.webp" alt="瞬滅與角色養成"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/06-armory.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/06-armory.webp" alt="軍械庫與武器強化"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/07-wings.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/07-wings.webp" alt="無人機庫"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/08-zones.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/08-zones.webp" alt="獵場選擇"><span class="enlarge" aria-hidden="true">＋</span></a>
+ <div class="screens" tabindex="0"><a href="/assets/primal/mistvale.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/mistvale.webp" alt="霧谷雨林，迅猛龍從四周包抄"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/lava-rift.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/lava-rift.webp" alt="熔岩斷層，熔山巨蜥登場"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/tundra.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/tundra.webp" alt="極夜凍原，無人機協同射擊"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/crimson.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/crimson.webp" alt="赤金沙海，迎戰沙蠍"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/marsh.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/marsh.webp" alt="幽光菌沼，拖曳搖桿閃避龍群"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/bastion.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/bastion.webp" alt="軍械庫，強化堡壘支援機槍"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/training.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/training.webp" alt="駿煞的能力培養"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/hangar.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/hangar.webp" alt="無人機庫，選擇斥候蜂"><span class="enlarge" aria-hidden="true">＋</span></a>
 </div></section>
  <section id="support" class="helpdesk"><h2>客服與玩家權益</h2>
  <p>本遊戲面向成人。正式交易、廣告及第三方登入尚未開放。帳號、存檔與結算需要網路連線。</p>

@@ -26,7 +26,10 @@
     </div></header>
 <main id="main">
  <section class="hunt">
- <img class="rex" src="/assets/primal/cover.webp" alt="" fetchpriority="high" width="844" height="1500">
+ <picture>
+   <source media="(max-width:720px)" srcset="/assets/primal/ambush.webp" width="960" height="1200">
+   <img class="rex" src="/assets/primal/surge.webp" alt="" fetchpriority="high" width="1793" height="877">
+ </picture>
  <div class="row"><div class="brief">
  <h1 class="identity"><img src="/assets/primal/wordmark.webp" alt="恐龍狂潮"><span>PRIMAL SURGE</span></h1>
  <h2>Can you survive 5 minutes?</h2>
@@ -40,7 +43,7 @@
  <h2>Five hunting grounds</h2>
  <div class="grounds"><article style="--biome:0%"><div><h3>Mistvale Jungle</h3><p>Cut through the ferns to shake off flanking raptors.</p></div></article><article style="--biome:25%"><div><h3>Lava Rift</h3><p>Step clear of red circles before the ground erupts.</p></div></article><article style="--biome:50%"><div><h3>Polar Tundra</h3><p>Dodge the mammoth’s stomp and watch for saber-toothed cats in the fog.</p></div></article><article style="--biome:75%"><div><h3>Crimson Dunes</h3><p>Watch for burrowing scorpions. Push the stick all the way out to escape quicksand.</p></div></article><article style="--biome:100%"><div><h3>Glowspore Marsh</h3><p>Skirt toxic spores and dodge the giant crocodile’s lunges.</p></div></article></div></section>
  <section class="gear">
-  <div class="armory"><img src="/assets/primal/04-base.webp" loading="lazy" alt="REAPER"><img src="/assets/primal/05-team.webp" loading="lazy" alt="OBLIVION"></div>
+  <img class="operators" src="/assets/primal/operators.webp" width="940" height="1175" loading="lazy" alt="REAPER and OBLIVION">
   <div class="loadout"><div class="eyeline">02 &nbsp; / &nbsp; LOADOUT</div>
   <h2>Pick your operator</h2>
   <h3>REAPER · Mobile assault</h3>
@@ -53,15 +56,19 @@
  <section class="endless"><div class="eyeline">03 &nbsp; / &nbsp; ENDLESS SURVIVAL</div><h2>Survive five minutes. Then go endless.</h2>
  <p>In a standard run, the pressure rises every 30 seconds. In Endless Survival, every second counts. Each of the five zones has five difficulties, with 25 global leaderboards for survival time.</p>
  </section>
+ <!-- Trailer slot. Insert the approved video and poster here, before the screenshots. -->
+ <template id="primal-trailer">
+  <figure class="trailer"></figure>
+ </template>
  <section id="gallery" class="gallery"><div><h2>In-game screenshots</h2><p>Pre-release version · Select an image to enlarge</p></div><div class="controls"><button class="round" data-step="-1" aria-label="Previous image"><svg class="i i-left" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7 7-7-7 7-7"/></svg></button><button class="round" data-step="1" aria-label="Next image"><svg class="i i-right" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
- <div class="screens" tabindex="0"><a href="/assets/primal/01-fight-20.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/01-fight-20.webp" alt="Raptors in Mistvale Jungle"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/03-zone1-7.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/03-zone1-7.webp" alt="Eruptions at Lava Rift"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/02-zone2-7.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/02-zone2-7.webp" alt="Ice fog on the Polar Tundra"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/04-base.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/04-base.webp" alt="REAPER at the outpost"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/05-team.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/05-team.webp" alt="OBLIVION and operator training"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/06-armory.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/06-armory.webp" alt="Weapon upgrades in the armory"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/07-wings.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/07-wings.webp" alt="Drone hangar"><span class="enlarge" aria-hidden="true">＋</span></a>
-<a href="/assets/primal/08-zones.webp"><img width="540" height="1170" loading="lazy" src="/assets/primal/08-zones.webp" alt="Hunting grounds"><span class="enlarge" aria-hidden="true">＋</span></a>
+ <div class="screens" tabindex="0"><a href="/assets/primal/mistvale.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/mistvale.webp" alt="Surrounded by raptors in Mistvale Jungle"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/lava-rift.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/lava-rift.webp" alt="A boss emerges at Lava Rift"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/tundra.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/tundra.webp" alt="Drone support on the Polar Tundra"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/crimson.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/crimson.webp" alt="Facing scorpions in the Crimson Dunes"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/marsh.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/marsh.webp" alt="Steering through Glowspore Marsh"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/bastion.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/bastion.webp" alt="Upgrading the M-6 in the armory"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/training.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/training.webp" alt="Training REAPER at the outpost"><span class="enlarge" aria-hidden="true">＋</span></a>
+<a href="/assets/primal/hangar.webp"><img width="720" height="1565" loading="lazy" src="/assets/primal/hangar.webp" alt="Selecting a scout drone in the hangar"><span class="enlarge" aria-hidden="true">＋</span></a>
 </div></section>
  <section id="support" class="helpdesk"><h2>Support and player rights</h2>
  <p>For adults. Purchases, ads and third-party sign-in are not yet open. Accounts, saves and results require a connection.</p>

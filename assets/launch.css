@@ -32,8 +32,10 @@ p.store-status,.app-lower .store-status{display:flex;gap:12px;justify-content:fl
 .world .scene,.world:after{position:absolute;inset:0 auto 0 0;width:calc(100% + var(--tilt));max-width:none;height:100%;z-index:-2;object-fit:cover;object-position:50% 59%}
 .world:after{content:"";z-index:-1;background:linear-gradient(0deg,#21152cf5,#472c23ad 16%,#35210e13 39%,transparent 53%)}
 .world.primal-surge{--tone:#ffae43;--deep:#291804;z-index:1}
-.primal-surge .scene,.primal-surge:after{left:calc(-1 * var(--tilt));clip-path:polygon(16.85% 0,100% 0,100% 100%,0 100%);object-position:52% 39%}
-.primal-surge:after{background:linear-gradient(0deg,#070d17,#0610178a 24%,transparent 48%,transparent 77%,#00141a52)}
+.primal-surge .scene,.primal-surge:after{left:calc(-1 * var(--tilt));clip-path:polygon(16.85% 0,100% 0,100% 100%,0 100%);}
+.primal-surge .scene{background:linear-gradient(#03101a66,#07121e),url('/assets/primal/surge.webp') 5% 0 / cover}
+.primal-surge .scene img{position:absolute;bottom:0;width:100%;height:83%;object-fit:cover;object-position:94% 50%;mask-image:linear-gradient(transparent,#000 15%)}
+.primal-surge:after{background:linear-gradient(0deg,#070d17,#0610178a 24%,transparent 48%,transparent 75%,#00141a3b)}
 .seam{position:absolute;inset:0;pointer-events:none;display:grid;place-items:center;z-index:2}
 .seam:before{content:"";position:absolute;inset:0;background:linear-gradient(#fff7,#fffbe6 50%,#fff6);clip-path:polygon(calc(50% + var(--tilt) - 1px) 0,calc(50% + var(--tilt) + 1px) 0,calc(50% - var(--tilt) + 1px) 100%,calc(50% - var(--tilt) - 1px) 100%)}
 .seam .i{width:28px;height:38px;color:#fffbea;filter:drop-shadow(0 0 9px #ffdd92)}
@@ -87,7 +89,7 @@ p.store-status,.app-lower .store-status{display:flex;gap:12px;justify-content:fl
 .surge main{padding-top:var(--bar)}
 .hunt{position:relative;isolation:isolate;background:radial-gradient(ellipse at 54% 20%,#18393c,transparent 68%)}
 .hunt .row{padding-block:clamp(70px,6vw,118px)}
-.hunt .rex{position:absolute;width:61%;height:100%;right:0;object-fit:cover;object-position:center 48%;z-index:-2;mask-image:linear-gradient(90deg,transparent,#000 28%)}
+.hunt .rex{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:67% 32%;z-index:-2;mask-image:linear-gradient(90deg,#0008 24%,#000 56%)}
 .hunt:after{position:absolute;content:"";inset:0;z-index:-1;background:linear-gradient(#04131838,transparent 42%,#06111700 70%,#061117)}
 .brief{width:49%}
 .brief .identity{gap:16px;margin-bottom:36px}
@@ -112,17 +114,18 @@ p.store-status,.app-lower .store-status{display:flex;gap:12px;justify-content:fl
 .grounds h3,.loadout h3{font-size:clamp(19px,1.6vw,29px);margin:0 0 9px;line-height:1.35;text-wrap:balance}
 .grounds p{font-size:15px;line-height:1.68;color:#f0f5fa;min-height:5em}
 .gear{display:grid;grid-template-columns:48% 1fr;gap:8%;align-items:center}
-.armory{display:flex;gap:4%;justify-content:center;padding-block:28px;background:radial-gradient(#174449,transparent 68%)}
-.armory img{width:46%;height:auto;object-fit:contain;align-self:flex-start;border-radius:14px;box-shadow:0 15px 40px #0004}
-.armory img:first-child{transform:translateY(-24px)}
-.armory img:last-child{transform:translateY(24px)}
+.operators{width:100%;height:auto;mask-image:linear-gradient(transparent,#000 11%,#000 76%,transparent)}
+.trailer video{width:100%;height:auto;display:block}
 .loadout h3{margin-top:30px;color:#ffd491}
-.endless{padding:clamp(45px,6vw,88px) 0;border-block:1px solid #f4c98542}
+.endless{isolation:isolate;position:relative;padding:clamp(45px,6vw,88px) 0;border-block:1px solid #f4c98542}
+.endless:before{content:"";position:absolute;z-index:-1;inset:0 0 0 30%;background:linear-gradient(90deg,#061117 1%,#061117db 32%,#06111714 82%),url('/assets/primal/dunes.webp') right 38% / cover}
+.endless h2,.endless p{width:65%}
 .endless p,.helpdesk p{margin-top:16px;max-width:48em}
 .surge .gallery p{font-size:14px;margin-top:9px}
 .helpdesk .docs{margin:23px 0;color:#ffc781}
 .helpdesk .doc-languages a{color:#ffdbab}
 @media(max-width:1150px){
+ .hunt .rex{mask-image:linear-gradient(90deg,#0005 39%,#000 59%)}
  .primary{gap:21px}.mast-row{gap:14px}.utilities{gap:15px}
  .worlds{height:560px}.pitch{gap:20px}
  .choices a{padding:12px 18px;font-size:15px;gap:8px}
@@ -160,7 +163,7 @@ p.store-status,.app-lower .store-status{display:flex;gap:12px;justify-content:fl
  .worlds{display:grid;height:auto;--tilt:0px}
  .world{min-height:clamp(max(342px,82vw),45svh,520px);padding:20px 0 26px}
  .world .scene{object-position:50% 56%}
- .primal-surge .scene,.primal-surge:after{clip-path:none;object-position:center 39%}
+ .primal-surge .scene,.primal-surge:after{clip-path:none}
  .world:after{background:linear-gradient(0deg,#191320eb,#38221f96 22%,transparent 45%)}
  .primal-surge:after{background:linear-gradient(0deg,#030c13,#050e167a 28%,transparent 51%)}
  .seam{display:none}.world+.world{border-top:1px solid #fff5}
@@ -185,7 +188,7 @@ p.store-status,.app-lower .store-status{display:flex;gap:12px;justify-content:fl
  .cl-windows.cl-gallery{grid-template-columns:1fr}
  #main .directory section{display:block}
  .directory .docs{margin-top:13px}
- .hunt .rex{width:100%;height:clamp(330px,86vw,505px);mask-image:linear-gradient(black 60%,transparent);object-position:50% 52%}
+ .hunt .rex{width:100%;height:clamp(330px,86vw,505px);mask-image:linear-gradient(black 60%,transparent);object-position:50% 10%}
  .hunt .row{padding-top:clamp(230px,60vw,360px);padding-bottom:0}
  .brief{width:100%}
  .brief .identity{margin:0 0 21px;gap:8px}
@@ -196,7 +199,10 @@ p.store-status,.app-lower .store-status{display:flex;gap:12px;justify-content:fl
  .grounds article:after{background:linear-gradient(90deg,#011018dc,transparent),linear-gradient(transparent 30%,#010912ac)}
  .grounds article:before{background-position:80% var(--biome)}
  .grounds p{min-height:0;max-width:18em}
- .armory{margin:0 0 26px}
+ .operators{margin:0 auto 26px;max-width:440px}
+ .endless:before{inset:0 0 auto;height:52vw;background:linear-gradient(transparent 30%,#061117),url('/assets/primal/dunes.webp') center 28% / cover}
+ .endless{padding-top:48vw}
+ .endless h2,.endless p{width:100%}
  .eyeline{font-size:11px}
  .surge .gallery h2{font-size:24px}
 }
