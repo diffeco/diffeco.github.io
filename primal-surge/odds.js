@@ -1,0 +1,66 @@
+'use strict';
+(()=>{
+ const spec={"case.volt.cost":[1,1000000,1,null],"case.volt.pity":[1,9999,1,null],"case.volt.redeem":[1,9999,1,null],"case.volt.rewards.0.0":[0,100,0.01,"case.volt"],"case.volt.rewards.1.0":[0,100,0.01,"case.volt"],"case.volt.rewards.1.1.0":[0,1000000,1,null],"case.volt.rewards.1.1.1":[0,1000000,1,null],"case.volt.rewards.1.1.2":[0,1000000,1,null],"case.volt.rewards.1.1.3":[0,1000000,1,null],"case.volt.rewards.2.0":[0,100,0.01,"case.volt"],"case.volt.rewards.2.1.0":[0,1000000,1,null],"case.volt.rewards.2.1.1":[0,1000000,1,null],"case.volt.rewards.2.1.2":[0,1000000,1,null],"case.volt.rewards.2.1.3":[0,1000000,1,null],"case.volt.rewards.3.0":[0,100,0.01,"case.volt"],"case.volt.rewards.3.1.0":[0,1000000,1,null],"case.volt.rewards.3.1.1":[0,1000000,1,null],"case.volt.rewards.3.1.2":[0,1000000,1,null],"case.volt.rewards.3.1.3":[0,1000000,1,null],"case.volt.rewards.4.0":[0,100,0.01,"case.volt"],"case.volt.rewards.4.1.0":[0,1000000,1,null],"case.volt.rewards.4.1.1":[0,1000000,1,null],"case.volt.rewards.4.1.2":[0,1000000,1,null],"case.volt.rewards.4.1.3":[0,1000000,1,null],"case.volt.rewards.5.0":[0,100,0.01,"case.volt"],"case.volt.rewards.5.1.0":[0,1000000,1,null],"case.volt.rewards.5.1.1":[0,1000000,1,null],"case.volt.rewards.5.1.2":[0,1000000,1,null],"case.volt.rewards.5.1.3":[0,1000000,1,null],"case.volt.duplicate.0":[0,1000000,1,null],"case.volt.duplicate.1":[0,1000000,1,null],"case.volt.duplicate.2":[0,1000000,1,null],"case.volt.duplicate.3":[0,1000000,1,null],"case.nova.cost":[1,1000000,1,null],"case.nova.pity":[1,9999,1,null],"case.nova.redeem":[1,9999,1,null],"case.nova.rewards.0.0":[0,100,0.01,"case.nova"],"case.nova.rewards.1.0":[0,100,0.01,"case.nova"],"case.nova.rewards.1.1.0":[0,1000000,1,null],"case.nova.rewards.1.1.1":[0,1000000,1,null],"case.nova.rewards.1.1.2":[0,1000000,1,null],"case.nova.rewards.1.1.3":[0,1000000,1,null],"case.nova.rewards.2.0":[0,100,0.01,"case.nova"],"case.nova.rewards.2.1.0":[0,1000000,1,null],"case.nova.rewards.2.1.1":[0,1000000,1,null],"case.nova.rewards.2.1.2":[0,1000000,1,null],"case.nova.rewards.2.1.3":[0,1000000,1,null],"case.nova.rewards.3.0":[0,100,0.01,"case.nova"],"case.nova.rewards.3.1.0":[0,1000000,1,null],"case.nova.rewards.3.1.1":[0,1000000,1,null],"case.nova.rewards.3.1.2":[0,1000000,1,null],"case.nova.rewards.3.1.3":[0,1000000,1,null],"case.nova.rewards.4.0":[0,100,0.01,"case.nova"],"case.nova.rewards.4.1.0":[0,1000000,1,null],"case.nova.rewards.4.1.1":[0,1000000,1,null],"case.nova.rewards.4.1.2":[0,1000000,1,null],"case.nova.rewards.4.1.3":[0,1000000,1,null],"case.nova.rewards.5.0":[0,100,0.01,"case.nova"],"case.nova.rewards.5.1.0":[0,1000000,1,null],"case.nova.rewards.5.1.1":[0,1000000,1,null],"case.nova.rewards.5.1.2":[0,1000000,1,null],"case.nova.rewards.5.1.3":[0,1000000,1,null],"case.nova.duplicate.0":[0,1000000,1,null],"case.nova.duplicate.1":[0,1000000,1,null],"case.nova.duplicate.2":[0,1000000,1,null],"case.nova.duplicate.3":[0,1000000,1,null],"case.rig.cost":[1,1000000,1,null],"case.rig.pity":[1,9999,1,null],"case.rig.rates.0":[0,100,0.01,"case.rig.rates"],"case.rig.rates.1":[0,100,0.01,"case.rig.rates"],"case.rig.rates.2":[0,100,0.01,"case.rig.rates"],"case.rig.rates.3":[0,100,0.01,"case.rig.rates"],"case.rig.rates.4":[0,100,0.01,"case.rig.rates"],"case.rig.guaranteed.3":[0,100,0.01,"case.rig.guaranteed"],"case.rig.guaranteed.4":[0,100,0.01,"case.rig.guaranteed"],"case.rig.duplicate.0":[0,1000000,1,null],"case.rig.duplicate.1":[0,1000000,1,null],"case.rig.duplicate.2":[0,1000000,1,null],"case.rig.duplicate.3":[0,1000000,1,null],"case.rig.duplicate.4":[0,1000000,1,null],"case.nimbus.cost":[1,1000000,1,null],"case.nimbus.pity":[1,9999,1,null],"case.nimbus.redeem":[1,9999,1,null],"case.nimbus.rewards.0.0":[0,100,0.01,"case.nimbus"],"case.nimbus.rewards.1.0":[0,100,0.01,"case.nimbus"],"case.nimbus.rewards.1.1.0":[0,1000000,1,null],"case.nimbus.rewards.1.1.1":[0,1000000,1,null],"case.nimbus.rewards.1.1.2":[0,1000000,1,null],"case.nimbus.rewards.1.1.3":[0,1000000,1,null],"case.nimbus.rewards.2.0":[0,100,0.01,"case.nimbus"],"case.nimbus.rewards.2.1.0":[0,1000000,1,null],"case.nimbus.rewards.2.1.1":[0,1000000,1,null],"case.nimbus.rewards.2.1.2":[0,1000000,1,null],"case.nimbus.rewards.2.1.3":[0,1000000,1,null],"case.nimbus.rewards.3.0":[0,100,0.01,"case.nimbus"],"case.nimbus.rewards.3.1.0":[0,1000000,1,null],"case.nimbus.rewards.3.1.1":[0,1000000,1,null],"case.nimbus.rewards.3.1.2":[0,1000000,1,null],"case.nimbus.rewards.3.1.3":[0,1000000,1,null],"case.nimbus.rewards.4.0":[0,100,0.01,"case.nimbus"],"case.nimbus.rewards.4.1.0":[0,1000000,1,null],"case.nimbus.rewards.4.1.1":[0,1000000,1,null],"case.nimbus.rewards.4.1.2":[0,1000000,1,null],"case.nimbus.rewards.4.1.3":[0,1000000,1,null],"case.nimbus.rewards.5.0":[0,100,0.01,"case.nimbus"],"case.nimbus.rewards.5.1.0":[0,1000000,1,null],"case.nimbus.rewards.5.1.1":[0,1000000,1,null],"case.nimbus.rewards.5.1.2":[0,1000000,1,null],"case.nimbus.rewards.5.1.3":[0,1000000,1,null],"case.nimbus.duplicate.0":[0,1000000,1,null],"case.nimbus.duplicate.1":[0,1000000,1,null],"case.nimbus.duplicate.2":[0,1000000,1,null],"case.nimbus.duplicate.3":[0,1000000,1,null]},base={"boxes":[{"name":"雷鳴補給箱","gun":11,"currency":0,"cost":18000,"pity":100,"redeem":100,"duplicate":[8000,60,6,0],"rewards":[[0.4,null],[5,[0,0,3,0]],[14.6,[0,18,0,0]],[20,[3000,0,0,0]],[25,[0,6,0,0]],[35,[1000,0,0,0]]],"key":"case.volt"},{"name":"星蝕典藏箱","gun":12,"currency":3,"cost":45,"pity":100,"redeem":100,"duplicate":[30000,120,12,0],"rewards":[[0.3,null],[8,[0,0,6,0]],[16.7,[0,30,0,0]],[20,[5000,0,0,0]],[25,[0,12,0,0]],[30,[2000,0,0,0]]],"key":"case.nova"},{"key":"case.rig","cost":16,"pity":20,"duplicate":[3,8,22,60,165],"rates":[0.35,0.37,0.2,0.068,0.012],"guaranteed":[0,0,0,0.988,0.012],"name":"前哨裝備箱"},{"key":"case.nimbus","name":"雷冠空投箱","cost":18,"pity":55,"redeem":45,"duplicate":[5600,46,5,35],"rewards":[[1.8,null],[6.2,[0,0,3,0]],[16,[0,13,0,0]],[21,[1650,0,0,0]],[24,[0,6,0,0]],[31,[720,0,0,0]]],"wing":4}]};
+ const terms={"zh-Hant":[{"labels":["每抽","保底","印記","重複","單件","一般","核心"],"money":["銀幣","合金","王牙","金幣"],"start":4,"size":18,"boxes":[["雷鳴補給箱","風暴叉擊步槍"],["星蝕典藏箱","日蝕熔星砲"],["雷冠空投箱","雷冠天龍"]],"rig":"前哨裝備箱","ranks":["普通","精良","稀有","史詩","傳說"]},"請在遊戲內查看最新機率"],"zh-Hans":[{"labels":["每抽","保底","印记","重复","单件","普通","核心"],"money":["银币","合金","王牙","金币"],"start":4,"size":18,"boxes":[["雷鸣补给箱","风暴叉击步枪"],["星蚀典藏箱","日蚀熔星砲"],["雷冠空投箱","雷冠天龙"]],"rig":"前哨装备箱","ranks":["普通","精良","稀有","史诗","传说"]},"请在游戏内查看最新概率"],"en":[{"labels":["Per draw","Guarantee","Seals","Duplicate","Per item","Normal","Cores"],"money":["Silver","Alloy","Boss fangs","Gold"],"start":4,"size":18,"boxes":[["Thunder Crate","Storm Rifle"],["Eclipse Crate","Eclipse Cannon"],["Storm Crate","Storm Dragon"]],"rig":"Outpost Gear Crate","ranks":["Common","Uncommon","Rare","Epic","Legendary"]},"Check current odds in the game"],"ja":[{"labels":["1回","確定回数","印章","重複","各アイテム","通常","コア"],"money":["銀貨","合金","王の牙","金貨"],"start":4,"size":18,"boxes":[["雷鳴補給箱","ストームライフル"],["星蝕コレクション箱","日蝕砲"],["雷冠補給箱","雷冠の天竜"]],"rig":"前哨装備箱","ranks":["ノーマル","アンコモン","レア","エピック","レジェンド"]},"最新の確率はゲーム内でご確認ください"],"ko":[{"labels":["1회","확정 횟수","인장","중복","개별","일반","코어"],"money":["은화","합금","보스 송곳니","금화"],"start":4,"size":18,"boxes":[["천둥 보급 상자","폭풍 소총"],["일식 수집 상자","일식 대포"],["뇌관룡 보급 상자","뇌관천룡"]],"rig":"전초기지 장비 상자","ranks":["일반","고급","희귀","영웅","전설"]},"게임에서 최신 확률을 확인하세요"],"de":[{"labels":["Je Ziehung","Garantie","Siegel","Duplikat","Je Objekt","Normal","Kerne"],"money":["Silber","Legierung","Bosszähne","Gold"],"start":4,"size":18,"boxes":[["Donnerkiste","Sturmgewehr"],["Eklipsekiste","Eklipse-Kanone"],["Sturmkiste","Sturmdrache"]],"rig":"Ausrüstungskiste","ranks":["Gewöhnlich","Ungewöhnlich","Selten","Episch","Legendär"]},"Aktuelle Chancen im Spiel prüfen"],"es":[{"labels":["Por tirada","Garantía","Sellos","Duplicado","Por objeto","Normal","Núcleos"],"money":["Plata","Aleación","Colmillos","Oro"],"start":4,"size":18,"boxes":[["Caja del trueno","Fusil de tormenta"],["Caja del eclipse","Cañón del eclipse"],["Caja de tormenta","Dragón del trueno"]],"rig":"Caja de equipo","ranks":["Común","Poco común","Raro","Épico","Legendario"]},"Consulta las probabilidades actuales en el juego"],"pt-BR":[{"labels":["Por sorteio","Garantia","Selos","Repetido","Por item","Normal","Núcleos"],"money":["Prata","Liga","Presas","Ouro"],"start":4,"size":18,"boxes":[["Caixa do trovão","Rifle da tempestade"],["Caixa do eclipse","Canhão do eclipse"],["Caixa da tempestade","Dragão do trovão"]],"rig":"Caixa de equipamento","ranks":["Comum","Incomum","Raro","Épico","Lendário"]},"Consulte as chances atuais no jogo"],"th":[{"labels":["ต่อครั้ง","การันตี","ตรา","ซ้ำ","ต่อชิ้น","ปกติ","แกน"],"money":["เงิน","โลหะผสม","เขี้ยวบอส","ทอง"],"start":4,"size":18,"boxes":[["กล่องสายฟ้า","ปืนไรเฟิลพายุ"],["กล่องสุริยุปราคา","ปืนใหญ่สุริยุปราคา"],["กล่องพายุ","มังกรสายฟ้า"]],"rig":"กล่องอุปกรณ์ด่านหน้า","ranks":["ทั่วไป","ชั้นดี","หายาก","มหากาพย์","ตำนาน"]},"ตรวจสอบโอกาสล่าสุดในเกม"],"id":[{"labels":["Per undian","Jaminan","Segel","Duplikat","Per item","Normal","Inti"],"money":["Perak","Paduan","Taring bos","Emas"],"start":4,"size":18,"boxes":[["Peti petir","Senapan badai"],["Peti gerhana","Meriam gerhana"],["Peti badai","Naga petir"]],"rig":"Peti perlengkapan","ranks":["Umum","Tidak biasa","Langka","Epik","Legendaris"]},"Lihat peluang terbaru dalam game"],"vi":[{"labels":["Mỗi lượt","Bảo đảm","Ấn","Trùng","Mỗi món","Thường","Lõi"],"money":["Bạc","Hợp kim","Nanh trùm","Vàng"],"start":4,"size":18,"boxes":[["Rương sấm sét","Súng trường bão tố"],["Rương nhật thực","Pháo nhật thực"],["Rương bão tố","Thiên long sấm sét"]],"rig":"Hòm trang bị","ranks":["Thường","Tốt","Hiếm","Sử thi","Huyền thoại"]},"Xem tỷ lệ hiện tại trong trò chơi"]};
+ const [poolTerms,fallback]=terms[document.documentElement.lang];
+ const target=document.querySelector('[data-primal-odds]');
+ const write=items=>target.replaceChildren(...items.map(s=>{const p=document.createElement('p');p.textContent=s;return p}));
+ let generation=0;
+ function render({values,rev,time}){
+  if(!Number.isSafeInteger(rev)||rev<0||!Number.isSafeInteger(time)||!values||Object.keys(spec).length!==Object.keys(values).length)throw Error();
+  const sums={};
+  for(const [k,[min,max,step,total]] of Object.entries(spec)){
+   const v=values[k];
+   if(!Number.isFinite(v)||v<min||v>max||Math.abs(v/step-Math.round(v/step))>1e-6)throw Error();
+   if(total)sums[total]=(sums[total]||0)+Math.round(v*100);
+  }
+  if(Object.values(sums).some(n=>n!==10000))throw Error();
+  const boxes=JSON.parse(JSON.stringify(base.boxes)),opsRevision=()=>true,opsValue=(k,original)=>values[k]??original;
+  for(const [i,t] of boxes.entries()){
+   const src=base.boxes[i],key=t.key+'.';
+   for(const k of ['cost','pity','redeem'])if(k in src)t[k]=opsValue(key+k,src[k]);
+   t.duplicate=src.duplicate.map((v,j)=>opsValue(key+'duplicate.'+j,v));
+   if(src.rewards)t.rewards=src.rewards.map(([p,g],j)=>[opsValue(key+'rewards.'+j+'.0',p),g&&g.map((v,n)=>opsValue(key+'rewards.'+j+'.1.'+n,v))]);
+   else for(const k of ['rates','guaranteed'])t[k]=src[k].map((v,j)=>Math.round(opsValue(key+k+'.'+j,v*100)*100)/10000);
+  }
+
+  const pools=boxes.slice(0,2),rigPool=boxes[2],wingPool=boxes[3];
+  function opsHelpText(d,i){
+ const lines=d.text[i],rule=d.poolTerms;
+ if(i!==3||!rule||typeof opsRevision!=='function'||!opsRevision())return lines;
+ const [per,cap,seals,dup,item,normal,cores]=rule.labels;
+ const money=values=>values.map((q,n)=>q?q+' '+rule.money[n]:'').filter(Boolean).join(' · ');
+ const pct=n=>String(Number(n.toFixed(6)))+'%';
+ const row=[];
+ for(const [index,b] of [...pools,wingPool].entries()){
+  const [box,prize]=rule.boxes[index];
+  const unit=b.currency===0?0:3;
+  row.push(box+' · '+per+' '+b.cost+' '+rule.money[unit],
+    cap+' '+b.pity+' · '+seals+' '+b.redeem,
+    b.rewards.map(([r,v])=>pct(r)+' '+(v?money(v)||'0':prize)).join(' / '),
+    dup+' → '+(money(b.duplicate)||'0'));
+ }
+ const b=rigPool;
+ row.push(rule.rig+' · '+per+' '+b.cost+' '+rule.money[3]+' · '+cap+' '+b.pity);
+ rule.ranks.forEach((name,n)=>{
+  const ordinary=100*b.rates[n],rare=100*b.guaranteed[n];
+  row.push(name+' · '+normal+' '+pct(ordinary)+' ('+item+' '+pct(ordinary/16)+') · '+cap+' '+pct(rare)+' ('+item+' '+pct(rare/16)+') · '+dup+' → '+b.duplicate[n]+' '+cores);
+ });
+ return [...lines.slice(0,rule.start),...row,...lines.slice(rule.start+rule.size)];
+}
+
+  return opsHelpText({text:[null,null,null,[]],poolTerms},3);
+ }
+ async function load(){
+  const id=++generation;
+  try{
+   const r=await fetch('https://ipjzbsrldwkxcbvnealh.supabase.co/rest/v1/rpc/ps_pool_odds',{method:'POST',headers:{apikey:'sb_publishable_1iKlY9V0RRJTqREpflslZQ_nMEACT5w','Content-Type':'application/json'},body:'{}',redirect:'error',cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(10000)});
+   if(!r.ok)throw Error();
+   const data=await r.json(),lines=render(data);
+   if(id===generation){write(lines);target.dataset.revision=data.rev}
+  }catch{if(id===generation){delete target.dataset.revision;write([fallback])}}
+ }
+ addEventListener('pageshow',load);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+ setInterval(()=>{if(!document.hidden)load()},60000);
+})();
