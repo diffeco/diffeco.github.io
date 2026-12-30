@@ -2,6 +2,7 @@
 
 // Add a public storefront URL to publish its download link across the site.
 const stores = {
+  "outbreak": {"App Store": null, "Google Play": null},
   "catlife": {
     "App Store": "https://apps.apple.com/tw/app/catlife-%E5%A4%A2%E6%83%B3%E8%B2%93%E5%B1%8B/id6848633104",
     "Google Play": null
@@ -46,4 +47,10 @@ for (const status of document.querySelectorAll('.store-status')) {
     return link;
   });
   status.replaceChildren(...buttons);
+}
+
+// A public URL replaces its platform's pre-launch label. Remove the review
+// notice as soon as either storefront is live.
+if(Object.values(stores.outbreak).some(Boolean)) {
+  document.querySelectorAll('[data-availability]').forEach(node=>node.hidden=true);
 }

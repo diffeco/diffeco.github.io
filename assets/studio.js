@@ -43,7 +43,7 @@ function updateHeader(){
   sections.forEach((item,i)=>{
     if(item && item.getBoundingClientRect().top<=Math.max(120,innerHeight*.28)) current=i;
   });
-  if(scrollY+innerHeight>=document.documentElement.scrollHeight-3) current=3;
+  if(scrollY+innerHeight>=document.documentElement.scrollHeight-3) current=document.querySelector(".zgame") ? links.length-1 : 3;
   if(!links[current].hasAttribute('aria-current')){
     links.forEach(a=>a.removeAttribute('aria-current'));
     links[current].setAttribute('aria-current','location');
@@ -235,7 +235,7 @@ if (gallerySwitch) {
     const id = location.hash.slice(1);
     if (panels.some(panel => panel.id === id)) selectGame(id, true);
   }
-  selectGame('moments', false);
+  selectGame(panels.some(p=>p.id==='outbreak')?'outbreak':'moments', false);
   readGame();
   for (const link of all('.peek,.switcher a')) {
     link.addEventListener('click', event => {
